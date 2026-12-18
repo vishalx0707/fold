@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "button",
+    "label": "Button",
+    "source": "src/components/liquid-glass/glass-button.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/button"
+  },
+  {
+    "slug": "action-button",
+    "label": "Action Button",
+    "source": "src/components/liquid-glass/glass-action-button.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/action-button"
+  },
+  {
+    "slug": "tabs",
+    "label": "Tabs",
+    "source": "src/components/liquid-glass/glass-tabs.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/tabs"
+  },
+  {
+    "slug": "badge",
+    "label": "Badge",
+    "source": "src/components/liquid-glass/glass-badge.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/badge"
+  },
+  {
+    "slug": "slide-to-confirm",
+    "label": "Slide to Confirm",
+    "source": "src/components/liquid-glass/glass-slide-to-confirm.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/slide-to-confirm"
+  },
+  {
+    "slug": "slider",
+    "label": "Slider",
+    "source": "src/components/liquid-glass/controls/RangeSlider.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/slider"
+  },
+  {
+    "slug": "switch",
+    "label": "Switch",
+    "source": "src/components/liquid-glass/controls/Switch.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/switch"
+  },
+  {
+    "slug": "checkbox",
+    "label": "Checkbox",
+    "source": "src/components/liquid-glass/controls/Checkbox.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/checkbox"
+  },
+  {
+    "slug": "select",
+    "label": "Select",
+    "source": "src/components/liquid-glass/glass-select.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/select"
+  },
+  {
+    "slug": "button-group",
+    "label": "Button Group",
+    "source": "src/components/liquid-glass/glass-button-group.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/button-group"
+  },
+  {
+    "slug": "dropdown-menu",
+    "label": "Dropdown Menu",
+    "source": "src/components/liquid-glass/glass-dropdown-menu.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/dropdown-menu"
+  },
+  {
+    "slug": "popover",
+    "label": "Popover",
+    "source": "src/components/liquid-glass/glass-popover.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/popover"
+  },
+  {
+    "slug": "menu",
+    "label": "Menu",
+    "source": "src/components/liquid-glass/glass-menu.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/menu"
+  },
+  {
+    "slug": "search",
+    "label": "Search",
+    "source": "src/components/liquid-glass/glass-search.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/search"
+  },
+  {
+    "slug": "input",
+    "label": "Input",
+    "source": "src/components/liquid-glass/glass-input.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/input"
+  },
+  {
+    "slug": "dialog",
+    "label": "Dialog",
+    "source": "src/components/liquid-glass/glass-dialog.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/dialog"
+  },
+  {
+    "slug": "accordion",
+    "label": "Accordion",
+    "source": "src/components/liquid-glass/glass-accordion.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/accordion"
+  },
+  {
+    "slug": "toast",
+    "label": "Toast",
+    "source": "src/components/liquid-glass/glass-toast.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/toast"
+  },
+  {
+    "slug": "date-reel",
+    "label": "Date Reel",
+    "source": "src/components/liquid-glass/glass-date-reel.tsx",
+    "docs": "https://liquidglass.onemorethink.dev/docs/date-reel"
+  },
+  {
+    "slug": "sweep",
+    "label": "Sweep",
+    "source": "src/components/liquid-glass/glass-sweep.ts",
+    "docs": "https://liquidglass.onemorethink.dev/docs/sweep"
+  }
+]
